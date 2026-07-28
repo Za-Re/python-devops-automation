@@ -56,5 +56,6 @@ python day1_scripting_basics/check_env.py --env staging --verbose
 |-----|-------|-------|
 | 1 | Scripting fundamentals — argparse, env vars, exit codes, precedence logic, pytest basics (`monkeypatch`, `capsys`) | |
 | 2 | Subprocess — shelling out to CLI tools, capturing output/exit codes | |
+| 3 | Filesystem operations — directories, metadata, and cleanup patterns | |
 
 *(updated as new days are added)*
